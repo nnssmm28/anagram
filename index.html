@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="mk">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <title>Анаграм</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="top">
+        <button id="records">♜ Рекорди</button
+        ><button id="theme" aria-label="Промени тема">Темна тема</button>
+      </div>
+      <h1>Анаграм</h1>
+      <p>Подреди ги буквите и откриј го зборот.</p>
+      <hr />
+      <div id="timer" aria-label="Поминато време">00:00</div>
+      <div id="letters" class="tiles" aria-label="Измешани букви"></div>
+      <div id="answer" class="tiles" aria-label="Одговор"></div>
+      <p id="message" role="status"></p>
+      <button id="check" class="primary">Провери</button>
+      <div class="actions">
+        <button id="clear">Одново</button><button id="skip">Прескокни</button
+        ><button id="reveal">Решение</button>
+      </div>
+      <button id="hint" class="wide">Помош (3)</button
+      ><button
+        id="other-solutions"
+        class="wide"
+        aria-expanded="false"
+        aria-controls="other-list"
+        hidden
+      >
+        Прикажи други решенија
+      </button>
+      <p id="other-list" hidden></p>
+      <button id="next" class="primary" hidden>Следен збор</button>
+      <p id="record-message" role="status" hidden></p>
+    </main>
+    <dialog id="stats-dialog" aria-labelledby="stats-title">
+      <h2 id="stats-title">Лични рекорди</h2>
+      <div id="stats-grid"></div>
+      <button id="close-stats" class="primary">Затвори</button>
+    </dialog>
+    <script src="words.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
